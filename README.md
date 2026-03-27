@@ -5,7 +5,7 @@ Analyze music store data using SQL to find sales trends and customer behavior.
 
 ## Tools Used
 - SQL
-- PostgreSQL / MySQL
+- PostgreSQL 
 
 ## Key Questions
 - Top selling genre
